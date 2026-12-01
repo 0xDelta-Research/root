@@ -30,7 +30,7 @@ const TeamProfiles = (props) => {
   return (
     <div className="w-full">
       {/* Grid ajustado com gap um pouco maior (gap-6) */}
-      <div className="grid grid-cols-1 md:grid-cols-3 xl:grid-cols-5 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-3 2xl:grid-cols-6 gap-6">
         {members.map((member, index) => {
           const IconComponent = iconMap[member.data.icon] || Terminal;
           const isRed = member.data.team === 'Red Team';

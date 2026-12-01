@@ -16,7 +16,8 @@ const teamOrder = [
   "SPECIEUNKN0WN_",
   "MENSVR",
   "SERROS404",
-  "E0B3"
+  "E0B3",
+  "41NS0PH4UR"
 ];
 const teamMembers = rawTeamMembers.sort((a, b) => {
   const indexA = teamOrder.indexOf(a.data.name);
@@ -170,7 +171,7 @@ const latestPosts = allPosts
 
      {/* 4. TEAM */}
       <section id="team" class="py-24 bg-[#050505]">
-        {/* MUDANÇA AQUI: max-w-[1800px] para dar espaço aos 5 cards */}
+        {/* max-w-[1800px]: espaço para os 6 cards numa linha em telas 2xl */}
         <div class="mx-auto px-6 max-w-[1800px]">
             <div class="mb-16 text-center">
                 <h2 class="text-3xl font-bold text-neutral-200 mb-2">Core Operators</h2>
