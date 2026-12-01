@@ -3,7 +3,7 @@ title: "TheGentlemen Ransomware: Threat Overview and Analysis"
 description: "Technical overview of TheGentlemen ransomware group, covering its operational model, TTPs, initial access vectors, and defensive considerations."
 risk: "INFO"
 pubDate: 2026-04-07
-author: "ANKHCORP"
+author: "MENSVR"
 team: "Blue Team"
 category: "Cyber Threat Intelligence"
 tags: ["Ransomware", "Threat Intelligence", "Cybersecurity", "TTPs", "Blue Team", "Malware"]

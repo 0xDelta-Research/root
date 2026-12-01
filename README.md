@@ -54,7 +54,7 @@ Cyber Threat Intelligence · OSINT · Privacy & Compliance
 | [UpCrypter Loader Delivering XWorm V5.6 RAT](https://0xdelta.org/blog/blue-team/malware-analysis-reverse-engineering/xworm-ucrypter-rat/) — full-chain analysis & config extraction | Malware Analysis | 0x_OLYMPUS |
 | [EvilSoul1337 — Stealer-as-a-Service](https://0xdelta.org/blog/blue-team/malware-analysis-reverse-engineering/evilsoul1337/) | Malware Analysis | 0x_OLYMPUS |
 | [Critical 10.0 — Full BI Infrastructure Compromise](https://0xdelta.org/blog/red-team/web-security/critical-microstrategy-default-creds/) | Web Security | SERROS404 |
-| [TheGentlemen Ransomware — Threat Overview](https://0xdelta.org/blog/blue-team/cyber-threat-intelligence/thegentlemen-ransomware-overview/) | Threat Intel | ANKHCORP |
+| [TheGentlemen Ransomware — Threat Overview](https://0xdelta.org/blog/blue-team/cyber-threat-intelligence/thegentlemen-ransomware-overview/) | Threat Intel | MENSVR |
 | [Critical IDOR in a PIX Payment Gateway](https://0xdelta.org/blog/blue-team/cyber-threat-intelligence/pix-gateway-idor/) | Threat Intel | 0x_OLYMPUS |
 | [Threat Actor Profile: Midia22](https://0xdelta.org/blog/blue-team/threat-hunting/midia22/) | Threat Hunting | MENSVR |
 
