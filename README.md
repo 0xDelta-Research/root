@@ -69,6 +69,7 @@ Cyber Threat Intelligence · OSINT · Privacy & Compliance
 | **[MENSVR](https://mensvr.com/)** | 🟣 Counter Adversary | Purple ops, threat hunting, malware analysis |
 | **[SERROS404](https://github.com/serros404)** | 🔴 Web Security Team | Web & API exploitation, bug bounty |
 | **[E0B3](https://github.com/Hunter-scriptkiddie)** | 🔴 Web Security Team | Bug hunting, recon methodology, tooling |
+| **[41NS0PH4UR](https://github.com/41NS0PH4UR)** | 🔵 Threat Hunter | Threat hunting, adversary detection, perimeter security (firewalls, proxies, EDR) |
 
 ## Responsible Disclosure
 
