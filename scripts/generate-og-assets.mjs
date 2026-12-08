@@ -2,6 +2,7 @@
 //   - src/assets/og/brand.png    : LOGO REAL (public/delta-favicon.png) + "0xDelta Research" (grande)
 //   - src/assets/og/bg-blue.png  : fundo 1200x630 (grid) + tag "BLUE TEAM" no canto
 //   - src/assets/og/bg-red.png   : fundo 1200x630 (grid) + tag "RED TEAM" no canto
+//   - src/assets/og/bg-purple.png: fundo 1200x630 (grid) + tag "PURPLE TEAM" no canto
 // Rodar com: node scripts/generate-og-assets.mjs
 import sharp from 'sharp';
 import { mkdirSync, readFileSync } from 'node:fs';
@@ -45,4 +46,5 @@ const bgFor = (label, color) => `<svg xmlns="http://www.w3.org/2000/svg" width="
 await sharp(Buffer.from(brand)).png().toFile('src/assets/og/brand.png');
 await sharp(Buffer.from(bgFor('BLUE TEAM', '#3b82f6'))).png().toFile('src/assets/og/bg-blue.png');
 await sharp(Buffer.from(bgFor('RED TEAM', '#ef4444'))).png().toFile('src/assets/og/bg-red.png');
-console.log('OG assets gerados: brand.png (grande) + bg-blue.png + bg-red.png');
+await sharp(Buffer.from(bgFor('PURPLE TEAM', '#a855f7'))).png().toFile('src/assets/og/bg-purple.png');
+console.log('OG assets gerados: brand.png (grande) + bg-blue.png + bg-red.png + bg-purple.png');
